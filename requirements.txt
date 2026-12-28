@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+pypdf
+pydantic
+requests
+python-dotenv
+anthropic
+openai
+sqlite-utils

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ekam-chatbot
+    runtime: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt && python scripts/setup_database.py
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: OMNIROUTE_BASE_URL
+        value: http://localhost:20128/v1
+      - key: OMNIROUTE_API_KEY
+        value: sk-6c5fe0be940e7f6b-3e41f9-f10a73ac
+      - key: OMNIROUTE_MODEL
+        value: Jarvis
